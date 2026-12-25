@@ -14,8 +14,8 @@ Qwen3-0.6B, budget B = 128 tokens per head, prompts of about 3,160 tokens, 80 RU
 | Drafts per prompt | - | 0 | 1 | 2 | 4 | 2.04 (mean) |
 
 - The stability rule gave the same answer as fixed M=4 on 79 of 80 prompts.
-- It drew a third draft on 3 prompts. Those are 3 of the 4 prompts where M=1 or M=2 was wrong and M=8 was right.
-- The task is easy: two drafts were enough for 76 of 80 prompts. Harder tasks and bigger models are the next step.
+- It drew a third draft on 3 prompts. All 3 are prompts where M=1 was wrong and M=8 was right, but two drafts were already right on them. The one prompt that needed three drafts is the one it missed.
+- The task is easy: one draft gave the same answer as M=8 on 75 of 80 prompts, and two drafts on 79 of 80. Harder tasks and bigger models are the next step.
 
 ![accuracy vs drafts](figures/accuracy_vs_drafts.png)
 
